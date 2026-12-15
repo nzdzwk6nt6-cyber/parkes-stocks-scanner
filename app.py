@@ -152,7 +152,8 @@ elapsed_minutes = max(1, min(390, int((now_ny - market_open).total_seconds() / 6
 
 try:
     with st.spinner("Checking market snapshots…"):
-        snapshots = client.get_stock_snapshots(symbols, feed=DataFeed.IEX)
+        snapshot_request = StockSnapshotRequest(symbol_or_symbols=symbols, feed=DataFeed.IEX)
+snapshots = client.get_stock_snapshot(snapshot_request)
         avg_vols = average_daily_volumes(api_key, secret_key, tuple(symbols))
 except Exception as exc:
     st.error("The market-data request failed. Check your API keys, connection and data-plan permissions.")
