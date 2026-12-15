@@ -7,7 +7,7 @@ import streamlit as st
 from streamlit_autorefresh import st_autorefresh
 from alpaca.data.historical import StockHistoricalDataClient
 from alpaca.data.enums import DataFeed
-from alpaca.data.requests import StockBarsRequest
+from from alpaca.data.requests import StockBarsRequest, StockSnapshotRequest
 from alpaca.data.timeframe import TimeFrame
 
 st.set_page_config(page_title="Parkes Stock Scanner", page_icon="📈", layout="wide")
