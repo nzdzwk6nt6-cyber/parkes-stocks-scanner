@@ -1,5 +1,6 @@
-streamlit>=1.36.0
-pandas>=2.0.0
-requests>=2.31.0
-plotly>=5.20.0
+streamlit>=1.38
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+requests>=2.31
 streamlit-autorefresh>=1.0.1
